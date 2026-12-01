@@ -13,7 +13,7 @@ Official company portfolio and quote request platform for **AATHIAA VENTURE SOLU
 1. Push this repository to GitHub (`main` branch).
 2. In the [Render Dashboard](https://dashboard.render.com), click **New +** → **Web Service** (or **Blueprint** to auto-read `render.yaml`), connect `aathiaaventuresolutions-sketch/aathiaa-portfolio`, and use:
    - **Runtime:** Node
-   - **Build Command:** `npm ci && npm run build`
+   - **Build Command:** `npm ci --include=dev && npm run build` (or `npm install && npm run build`)
    - **Start Command:** `npm start`
    - **Health Check Path:** `/api/health`
 3. Add the **Resend Environment Variables** below under **Environment**.
